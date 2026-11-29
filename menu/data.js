@@ -168,7 +168,7 @@ window.FOREUNDER = {
       elevation: "3,300+ ft", cert: "Certified Organic",
       expect: "Wet-hulled Indonesian coffee from the Serba Usaha Cooperative, roasted medium-dark. Dark chocolate, warm spice and a subtle earthy sweetness, with mild acidity and a velvety finish.",
       scale: { body: 4, acidity: 2, roast: 4 },
-      recipe: "18 g in · 36 g out · start grind 12.5 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 12.5: closest match is the Sumatra (also wet hulled, ~13.5 late in its bag), roasted a step lighter so it should want a little finer. Correct from the first shot at about 5 s per grind step."
+      recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Grind 10.5 next: 12.5 ran 20.2 s under 9 bar and tasted bad, so two steps finer at about 5 s per step. Started at 12.5: closest match is the Sumatra (also wet hulled, ~13.5 late in its bag), roasted a step lighter so it should want a little finer. Correct from the first shot at about 5 s per grind step."
     },
     {
       id: "guatemalan-medium", bagOz: 8, left: 6,
