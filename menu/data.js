@@ -97,7 +97,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 40 g out · grind 9.5 · 92/90 °C · about 28–32 s", dialNote: "Grind 9 from 11/7 as the bag ages (grind 10 ran 25.8 s on the soft-PI profile; a full step adds about 9 s on this bean). 92 °C fixed it on 10/29: 94 °C tasted bitter, grassy and like black licorice; 92 came out thicker and creamy. Earlier: grind 10 at 94 °C ran 29.8 s to 39.4 g on 10/18: cleaner, fruity, tastes like dates. Grind 9 at 93 °C ran 38.5 s and came out lighter. Kealey's oat-milk latte coffee."
     },
     {
-      id: "sumatra", left: 4, bagArt: "photos/bag-sumatra.jpg",
+      id: "sumatra", bagOz: 12, left: 4, bagArt: "photos/bag-sumatra.jpg",
       status: "bar",
       name: "Sumatra Mandheling", short: "Sumatra", cue: "Deep, earthy, bold",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -116,7 +116,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C · target 28–32 s", dialNote: "Grind 13 on 11/27: 32.9 s to 35.9 g, clean. The bag is drifting finer as it ages. Grind 14 on 11/21 ran 27.7 s and 22.5 s (a touch fast), so 13.5 is the setting. Grind 12 ran 41.7 s. Before that: grind 9.5 ran 49–63 s across four shots (11/15–11/21), and 8.5 ran 58.5 s on 11/15. Grind 8.5 on the standard profile, 11/7: 39.0 s to 36.2 g, great crema and full body. Mocha shots that night ran 38.2 s and 45.2 s. Lever profile at the same grind ran 54 s and tasted over-extracted by comparison. If it tastes ashy or bitter, drop the brew phase to 88 °C. Side-by-side test planned: Sumatra PI vs Sumatra Lever."
     },
     {
-      id: "honduras", logName: "Hill of Beans Honduras", left: 0, bagArt: "photos/bag-honduras.jpg",
+      id: "honduras", bagOz: 8, logName: "Hill of Beans Honduras", left: 0, bagArt: "photos/bag-honduras.jpg",
       status: "out",
       name: "Honduras \"Manos de Mujer\"", short: "Honduras", cue: "Chocolate, earthy, smooth",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -135,7 +135,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 40 g out · grind 9.5 · 92/90 °C · about 28 s", dialNote: "Bag aging: grind 9.5 ran 27.7 s on 11/26 (10.25 ran 25.2 s, 11 had drifted to 23–27 s). Best at 40 g out: 29.2 s to 40.1 g at grind 11 on 11/8 had much better flavor, with some earthy tones. At 36 g out it ran 33.0 s. On the way there, 13 ran 21.7 s and 12 ran 28.0 s (about 5–6 s per step on this bean)."
     },
     {
-      id: "northwest-espresso", left: 6, bagArt: "photos/bag-northwest.jpg",
+      id: "northwest-espresso", bagOz: 8, left: 6, bagArt: "photos/bag-northwest.jpg",
       status: "bar",
       name: "Northwest Espresso", short: "Northwest", cue: "Smooth, bold, smoky",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -152,7 +152,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 11.5 · 92/90 °C · about 30–32 s", dialNote: "Grind 11.5, 11/16: 31.7 s to 36.4 g. Grind 12, 11/15: 30.0 s to 35.7 g on the first pull, in range. Why 12 to start: Rockbrook, the closest blend, dialed at 13, and this bag is fresher, so it should run a little faster. About 5–6 s per grind step."
     },
     {
-      id: "java-estate", left: 11,
+      id: "java-estate", bagOz: 8, left: 11,
       status: "bar",
       name: "Java Estate", short: "Java", cue: "Dark chocolate, warm spice, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -171,7 +171,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · start grind 12.5 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 12.5: closest match is the Sumatra (also wet hulled, ~13.5 late in its bag), roasted a step lighter so it should want a little finer. Correct from the first shot at about 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", left: 6,
+      id: "guatemalan-medium", bagOz: 8, left: 6,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
