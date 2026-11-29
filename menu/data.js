@@ -13,7 +13,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Nov 27, 2:55 PM",
+  leftAsOf: "Nov 28, 7:46 PM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -150,7 +150,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 11.5 · 92/90 °C · about 30–32 s", dialNote: "Grind 11.5, 11/16: 31.7 s to 36.4 g. Grind 12, 11/15: 30.0 s to 35.7 g on the first pull, in range. Why 12 to start: Rockbrook, the closest blend, dialed at 13, and this bag is fresher, so it should run a little faster. About 5–6 s per grind step."
     },
     {
-      id: "java-estate", left: 12,
+      id: "java-estate", left: 11,
       status: "bar",
       name: "Java Estate", short: "Java", cue: "Dark chocolate, warm spice, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -169,7 +169,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · start grind 12.5 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 12.5: closest match is the Sumatra (also wet hulled, ~13.5 late in its bag), roasted a step lighter so it should want a little finer. Correct from the first shot at about 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", left: 12,
+      id: "guatemalan-medium", left: 8,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
