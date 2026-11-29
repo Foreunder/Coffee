@@ -1,9 +1,9 @@
-// Courses for the Foreunder Pub Quiz. Each hole's par sets the question: par 3 = easy, par 4 = normal, par 5 = hard.
+// Courses for the ForeUnder Pub Quiz. Each hole's par sets the question: par 3 = easy, par 4 = normal, par 5 = hard.
 // pars = championship setup from the most recent Masters / Open / U.S. Open played there
 // (Open venues last used before 1933 show today's club card; Riviera shows its current tour card).
 // names = famous hole names shown on the tee countdown.
 window.COURSES = [
-  {"id": "foreunder", "name": "Foreunder Links", "loc": "The pub room", "tour": "house", "pars": [4, 3, 5, 4, 4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 3, 4, 5, 4], "names": {}, "note": "House course"},
+  {"id": "foreunder", "name": "ForeUnder Links", "loc": "The pub room", "tour": "house", "pars": [4, 3, 5, 4, 4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 3, 4, 5, 4], "names": {}, "note": "House course"},
   {"id": "augusta", "name": "Augusta National", "loc": "Augusta, Georgia", "tour": "masters", "pars": [4, 5, 4, 3, 4, 3, 4, 5, 4, 4, 4, 3, 5, 4, 5, 3, 4, 4], "names": {"1": "Tea Olive", "2": "Pink Dogwood", "3": "Flowering Peach", "4": "Flowering Crab Apple", "5": "Magnolia", "6": "Juniper", "7": "Pampas", "8": "Yellow Jasmine", "9": "Carolina Cherry", "10": "Camellia", "11": "White Dogwood", "12": "Golden Bell", "13": "Azalea", "14": "Chinese Fir", "15": "Firethorn", "16": "Redbud", "17": "Nandina", "18": "Holly"}, "note": "The Masters"},
   {"id": "standrews", "name": "St Andrews Old Course", "loc": "St Andrews, Scotland", "tour": "open", "pars": [4, 4, 4, 4, 5, 4, 4, 3, 4, 4, 3, 4, 4, 5, 4, 4, 4, 4], "names": {"1": "Burn", "14": "Long (Hell Bunker)", "17": "Road Hole", "18": "Tom Morris"}, "note": "30 Opens, last 2022"},
   {"id": "carnoustie", "name": "Carnoustie", "loc": "Carnoustie, Scotland", "tour": "open", "pars": [4, 4, 4, 4, 4, 5, 4, 3, 4, 4, 4, 4, 3, 5, 4, 3, 4, 4], "names": {"6": "Hogan's Alley", "14": "Spectacles"}, "note": "8 Opens, last 2018"},

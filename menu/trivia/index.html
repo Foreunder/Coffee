@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foreunder Pub Quiz</title>
+<title>ForeUnder Pub Quiz</title>
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans+SC:wght@500;700&display=swap">
 <style>
@@ -318,8 +318,8 @@ h1{font:400 calc(4.6*var(--u))/1 "IM Fell English SC",Georgia,serif;letter-spaci
   function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function joinUrl(){ var r = PQ.qs.get("relay"); if (r) return location.origin + location.pathname.replace(/index\.html$/, "") + "play.html?room=" + S.room + "&relay=" + encodeURIComponent(r); return (M.siteUrl || location.href.replace(/trivia\/.*$/, "")) + "trivia/play.html?room=" + S.room; }
 
-  // Game modes: Pub Night uses every category, Foreunder is the house specialty, Pick lets the host choose.
-  var PRESETS = { pub: { name: "Pub Night" }, foreunder: { name: "Foreunder", cats: ["Coffee", "Golf", "Scotland"] }, pick: { name: "Pick categories" } };
+  // Game modes: Pub Night uses every category, ForeUnder is the house specialty, Pick lets the host choose.
+  var PRESETS = { pub: { name: "Pub Night" }, foreunder: { name: "ForeUnder", cats: ["Coffee", "Golf", "Scotland"] }, pick: { name: "Pick categories" } };
   // Our own questions plus the Open Trivia DB download (house categories first in the list).
   function bank(){ return window.QUIZ.concat(window.FAMILY ? FAMILY.questions() : [], window.OTDB ? OTDB.questions() : []); }
   function allCats(){ var seen = {}, out = []; bank().forEach(function(q){ if (!seen[q.c]){ seen[q.c] = 1; out.push(q.c); } }); return out; }
@@ -626,7 +626,7 @@ h1{font:400 calc(4.6*var(--u))/1 "IM Fell English SC",Georgia,serif;letter-spaci
     for (var n = 0; n < 14 && (app.scrollHeight > app.clientHeight + 1 || app.scrollWidth > app.clientWidth + 1 || document.documentElement.scrollWidth > window.innerWidth + 1); n++){ u *= 0.93; app.style.setProperty("--u", u + "px"); }
   }
   window.addEventListener("resize", fit);
-  function bootView(){ return el("div",null, el("h1",{text:"Foreunder Pub Quiz"}), el("p",{class:"it" + (S.err ? " err" : ""), text: S.err || "Setting up the game…"})); }
+  function bootView(){ return el("div",null, el("h1",{text:"ForeUnder Pub Quiz"}), el("p",{class:"it" + (S.err ? " err" : ""), text: S.err || "Setting up the game…"})); }
   function qrSvg(url){
     if (typeof qrcode !== "function") return el("div",{style:"color:#111"}, url);
     var q = qrcode(0, "M"); q.addData(url); q.make();

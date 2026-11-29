@@ -1,4 +1,4 @@
-// Foreunder Pub Quiz sound: golf call-outs (spoken by the device's voice) plus sound effects made on the fly
+// ForeUnder Pub Quiz sound: golf call-outs (spoken by the device's voice) plus sound effects made on the fly
 // with Web Audio, so there are no audio files to download. Every call-out also shows on the TV as a banner,
 // so the room still gets it if a device has no voice. SFX.on(false) mutes everything (saved per device).
 window.SFX = (function(){

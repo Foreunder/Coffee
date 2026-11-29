@@ -1,4 +1,4 @@
-// Foreunder Pub Quiz question bank.
+// ForeUnder Pub Quiz question bank.
 // Each question: c = category, q = question, a = answers (the FIRST one is correct; they are shuffled at game time), f = optional fun fact shown on the reveal.
 // Keep facts that won't go out of date. Add new questions anywhere; ids are generated from the text.
 window.QUIZ = [
@@ -12,7 +12,7 @@ window.QUIZ = [
   { c: "Coffee", d: "medium", q: "A coffee bean is actually the seed of what?", a: ["A cherry-like fruit","A nut","A bean pod","A flower bulb"] },
   { c: "Coffee", d: "medium", q: "Besides Arabica, which coffee species makes up most of the world's coffee?", a: ["Robusta","Typica","Bourbon","Geisha"] },
   { c: "Coffee", d: "medium", q: "Which beans have more caffeine?", a: ["Robusta","Arabica","They're the same","It depends only on the roast"], f: "Robusta has roughly twice the caffeine of Arabica." },
-  { c: "Coffee", d: "hard", q: "\"Monsooned Malabar\" coffee comes from which country?", a: ["India","Indonesia","Kenya","Colombia"], f: "The beans are left open to monsoon winds, which swells them and strips out acidity. It's on the Foreunder menu." },
+  { c: "Coffee", d: "hard", q: "\"Monsooned Malabar\" coffee comes from which country?", a: ["India","Indonesia","Kenya","Colombia"], f: "The beans are left open to monsoon winds, which swells them and strips out acidity. It's on the ForeUnder menu." },
   { c: "Coffee", d: "easy", q: "Kona coffee is grown in which U.S. state?", a: ["Hawaii","California","Florida","Georgia"] },
   { c: "Coffee", d: "medium", q: "What is the crema on top of an espresso?", a: ["Coffee oils and gas bubbles","Milk foam","Caramelized sugar","Floating coffee grounds"] },
   { c: "Coffee", d: "medium", q: "An affogato is espresso poured over what?", a: ["Vanilla ice cream","Whipped cream","Hot chocolate","Shaved ice"] },
@@ -64,7 +64,7 @@ window.QUIZ = [
   { c: "Scotland", d: "hard", q: "Burns Night is celebrated on which date?", a: ["January 25","March 17","November 30","December 31"] },
   { c: "Scotland", d: "medium", q: "What is the highest mountain in the British Isles?", a: ["Ben Nevis","Snowdon","Ben Lomond","Scafell Pike"] },
   { c: "Scotland", d: "easy", q: "What is the pattern on a kilt called?", a: ["Tartan","Paisley","Argyle","Houndstooth"] },
-  { c: "Scotland", d: "hard", q: "Scottish tablet is a sweet made mostly from sugar, butter and…", a: ["Condensed milk","Honey","Oats","Chocolate"], f: "It inspired the Tablet Latte on the Foreunder menu." },
+  { c: "Scotland", d: "hard", q: "Scottish tablet is a sweet made mostly from sugar, butter and…", a: ["Condensed milk","Honey","Oats","Chocolate"], f: "It inspired the Tablet Latte on the ForeUnder menu." },
   { c: "Scotland", d: "medium", q: "Irn-Bru, Scotland's famous soda, is what color?", a: ["Orange","Red","Green","Clear"] },
   { c: "Scotland", d: "medium", q: "Which inventor of the telephone was born in Edinburgh?", a: ["Alexander Graham Bell","Thomas Edison","Nikola Tesla","Guglielmo Marconi"] },
   { c: "Scotland", d: "medium", q: "Edinburgh's Royal Mile runs from the castle to which palace?", a: ["Holyrood","Buckingham","Balmoral","Stirling"] },

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foreunder Table Card</title>
+<title>ForeUnder Table Card</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@1&family=Alegreya+Sans+SC:wght@500&display=swap">
 <style>
 /* A 4x6 inch portrait card for a walnut tabletop frame. Print at 100% scale. */
@@ -29,7 +29,7 @@ h1{font:400 34pt/1 "IM Fell English SC",Georgia,serif;letter-spacing:.06em;margi
 <body>
 <p class="tip">Print at 100% (actual size) on 4×6 photo or card stock, then slide into the frame.</p>
 <div class="card">
-  <img class="logo" src="crest.png" alt="Foreunder Coffee House">
+  <img class="logo" src="crest.png" alt="ForeUnder Coffee House">
   <div id="qr" aria-label="QR code for the coffee menu"></div>
   <div style="display:flex;flex-direction:column;gap:8px;align-items:center">
     <div class="scan" id="scanline">Scan to see our coffees.</div>
@@ -40,7 +40,7 @@ h1{font:400 34pt/1 "IM Fell English SC",Georgia,serif;letter-spacing:.06em;margi
 <script src="data.js?v=20261127c"></script>
 <script>
 var ORDER=/[?&]order\b/.test(location.search); var URL=window.FOREUNDER.siteUrl+(ORDER?"?order":"");
-if(ORDER){document.getElementById("scanline").textContent="Scan to see our coffees and order.";document.querySelector(".url").textContent="foreunder.github.io/Coffee/menu/?order";document.title="Foreunder Table Card (ordering)";}
+if(ORDER){document.getElementById("scanline").textContent="Scan to see our coffees and order.";document.querySelector(".url").textContent="foreunder.github.io/Coffee/menu/?order";document.title="ForeUnder Table Card (ordering)";}
 var q = qrcode(0, "M"); q.addData(URL); q.make();
 document.getElementById("qr").innerHTML = q.createSvgTag({cellSize: 8, margin: 0, scalable: true}).replace(/fill="white"/g, 'fill="#f3ead6"').replace(/fill="black"/g, 'fill="#14231b"');
 </script>

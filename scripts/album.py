@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add photos to the Foreunder photo album (album/album.json + album/photos/).
+"""Add photos to the ForeUnder photo album (album/album.json + album/photos/).
 
     python3 scripts/album.py PHOTO_OR_FOLDER [...] [--place "Edinburgh, Scotland"] [--date 2026-09-14] [--caption "..."]
 

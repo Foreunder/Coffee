@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f1c16">
-<meta property="og:title" content="Foreunder Coffee House">
+<meta property="og:title" content="ForeUnder Coffee House">
 <meta property="og:description" content="See our coffees on your phone.">
 <meta property="og:image" content="https://foreunder.github.io/Coffee/menu/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<title>Foreunder Coffee House</title>
+<title>ForeUnder Coffee House</title>
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,8 +427,8 @@ function renderMenu(){
   app.replaceChildren();
   app.append(
     el("header",{class:"crest"},
-      el("img",{class:"logo",src:"crest-sm.png",alt:"Foreunder Coffee House crest: crossed golf clubs, a steaming cup and a thistle"}),
-      el("h1",{class:"sr",text:"Foreunder Coffee House"}),
+      el("img",{class:"logo",src:"crest-sm.png",alt:"ForeUnder Coffee House crest: crossed golf clubs, a steaming cup and a thistle"}),
+      el("h1",{class:"sr",text:"ForeUnder Coffee House"}),
       el("div",{class:"est",text:"est. 2026"}),
       el("div",{class:"rule"})
     )
@@ -452,7 +452,7 @@ function renderMenu(){
     const available = d.uses === "none" || beansFor(d).length > 0;
     if (!available) return;
     (d.section === "dessert" ? dessertList : d.section === "seasonal" ? seasonList : list).append(el("li",{class:"drink" + (d.signature ? " signature" : "") + (d.photo && !ORDERING ? " hasph" : ""), id:"d-" + d.id},
-      d.photo && !ORDERING ? el("img",{class:"ph",src:d.photo,alt:d.name + " made at the Foreunder bar",loading:"lazy"}) : null,
+      d.photo && !ORDERING ? el("img",{class:"ph",src:d.photo,alt:d.name + " made at the ForeUnder bar",loading:"lazy"}) : null,
       d.signature ? el("div",{class:"sig",text:"house signature"}) : null,
       el("div",{class:"n"}, d.name, lately.has(d.id) ? el("span",{class:"lately",text:"not made lately"}) : null),
       el("div",{class:"l",text:d.line}),
@@ -501,14 +501,14 @@ function renderMenu(){
   }
 
   if (!ORDERING){
-    app.append(el("footer",null, el("a",{href:"about.html" + MODE_QS,text:"Why a thistle? Read our story"}), el("div",{text:"Foreunder · Omaha, Nebraska"})));
+    app.append(el("footer",null, el("a",{href:"about.html" + MODE_QS,text:"Why a thistle? Read our story"}), el("div",{text:"ForeUnder · Omaha, Nebraska"})));
     document.body.classList.add("noorder");
     return;
   }
   // Order
   app.append(el("section",{id:"order"}, el("h2",{text:"Place your order"}), el("p",{class:"sub",text:"Pick a drink and a bean. Your order goes straight to Jamey."}), orderForm()));
 
-  app.append(el("footer",null, el("a",{href:"about.html" + MODE_QS,text:"Why a thistle? Read our story"}), el("div",{text:"Foreunder · Omaha, Nebraska"})));
+  app.append(el("footer",null, el("a",{href:"about.html" + MODE_QS,text:"Why a thistle? Read our story"}), el("div",{text:"ForeUnder · Omaha, Nebraska"})));
   const bar = el("div",{class:"orderbar"}, el("button",{class:"btn solid",type:"button",onclick:()=>openOrder(),text:"order a drink"}));
   app.append(bar);
   // Hide the floating button once the order form is on screen.
@@ -528,7 +528,7 @@ function onTap(){
     grindText(b) ? el("span",{class:"tg",text:grindText(b)}) : null,
     leftText(b) ? el("span",{class:"tl" + (b.left <= 4 ? " low" : ""),text:leftText(b)}) : null);
   return el("div",{class:"ontap"},
-    el("div",{class:"label",text:"Coffee on the bar today"}),
+    el("div",{class:"label",text:"Our coffees today"}),
     el("div",{class:"taps"}, ...onBar.map(chip)),
     pressBeans.length ? el("p",{class:"tpress"}, "French press: ", ...pressBeans.map((b,i) => [i ? ", " : "", el("a",{href:"#b-" + b.id,onclick:e=>{e.preventDefault();go(b.id);},text:b.short || b.name})])) : null,
     el("p",{class:"thint",text:"Any espresso drink works with any of these. Tap one for the full story."}));
@@ -711,7 +711,7 @@ function readyAlert(){
     if (chimeCtx){ chimeCtx.resume(); [0, .22, .44].forEach((t,i) => { const o = chimeCtx.createOscillator(), g = chimeCtx.createGain(); o.type = "sine"; o.frequency.value = [784, 988, 1175][i]; const at = chimeCtx.currentTime + t; g.gain.setValueAtTime(0, at); g.gain.linearRampToValueAtTime(.25, at + .02); g.gain.exponentialRampToValueAtTime(.001, at + .6); o.connect(g).connect(chimeCtx.destination); o.start(at); o.stop(at + .65); }); }
   }catch(e){}
   try{ if (navigator.vibrate) navigator.vibrate([200,100,200]); }catch(e){}
-  document.title = "☕ Your drink is ready · Foreunder";
+  document.title = "☕ Your drink is ready · ForeUnder";
 }
 
 function showSent(id, name, line, note, ok){
@@ -761,7 +761,7 @@ function picker(){
   function result(){
     if (ans.style === "none") return [pickFrom(["hotchoc"]), "Rich dark chocolate, no coffee at all."];
     if (ans.milk === "black") return ans.style === "bold"
-      ? [pickFrom(["espresso","americano"]), "The purest taste of the coffee."]
+      ? [pickFrom(["espresso","americano"]), "The purest taste of our coffee."]
       : [pickFrom(["americano","press","espresso"]), "Long, clean and easy to sip."];
     if (ans.sweet === "yes") return [pickFrom(["mocha","latte"]), "Espresso, real dark chocolate and steamed milk."];
     if (ans.milk === "little") return ans.style === "bold"
@@ -799,7 +799,7 @@ function picker(){
   return el("div",{class:"pickbox"}, start, wrap);
 }
 
-// "Not made lately": reads the Shot Log mirror and flags the everyday espresso drinks made least recently.
+// "Not made lately": reads the shot log and flags the everyday espresso drinks made least recently.
 const DRINK_MATCH = [
   ["groundscrew", /grounds crew|swilcan/i], ["mocha", /mocha/i], ["flatwhite", /flat white/i],
   ["cappuccino", /cappuccino/i], ["cortado", /cortado/i], ["macchiato", /macchiato/i],
@@ -822,7 +822,7 @@ function renderMenuBoard(){
   app.className = "";
   app.replaceChildren();
   const head = el("header",{class:"mb-head"},
-    el("img",{class:"mb-crest",src:"crest-sm.png",alt:"Foreunder Coffee House"}),
+    el("img",{class:"mb-crest",src:"crest-sm.png",alt:"ForeUnder Coffee House"}),
     el("div",{class:"mb-title"}, el("div",{class:"mb-tag",text:"A good round starts here."}), el("div",{class:"mb-sub",text:"Every espresso drink is a double shot, pulled to order."})),
     (() => { const sd = M.drinks.filter(d => d.section === "seasonal" && d.tv !== false && (d.uses === "none" || beansFor(d).length)); return sd.length ? el("div",{class:"mb-season"}, el("div",{class:"k",text:(M.season && M.season.name ? M.season.name : "Seasonal") + " seasonal"}), ...sd.map(d => el("div",{class:"sd"}, el("span",{class:"n",text:d.name}), el("span",{class:"l",text:d.line})))) : el("div"); })(),
     el("div",{class:"mb-qr"}, el("div",{class:"qrbox",id:"qr"}), el("div",{class:"mb-scan",text:"Scan to read it on your phone."}))
@@ -869,7 +869,7 @@ function renderBoard(){
   app.className = "";
   app.replaceChildren();
   const left = el("div",null,
-    el("img",{class:"logo",src:"crest-sm.png",alt:"Foreunder Coffee House"}),
+    el("img",{class:"logo",src:"crest-sm.png",alt:"ForeUnder Coffee House"}),
     el("h2",{text:"Drinks"})
   );
   const list = el("ul",{class:"drinks"});
@@ -1012,7 +1012,7 @@ function renderTable(){
   const qr = el("div",{class:"qrbox"});
   const wait = el("div",{class:"wait"});
   app.append(el("div",{class:"tstand"},
-    el("img",{class:"logo",src:"crest-sm.png",alt:"Foreunder Coffee House"}),
+    el("img",{class:"logo",src:"crest-sm.png",alt:"ForeUnder Coffee House"}),
     el("div",{class:"side"}, qr, el("div",{class:"scan",text:SCAN_LINE}), wait)
   ));
   makeQR(qr);

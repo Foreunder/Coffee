@@ -1,5 +1,5 @@
 /**
- * Foreunder guest backend (Google Apps Script, bound to the "Foreunder Guest Data" sheet).
+ * ForeUnder guest backend (Google Apps Script, bound to the "Foreunder Guest Data" sheet).
  *
  * The menu site sends two kinds of posts here:
  *   {type:"rating", coffee, rating (2-6, or 0 to clear), name, device}

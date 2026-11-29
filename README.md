@@ -1,33 +1,43 @@
-# Coffee Log
+# ForeUnder Coffee House
 
-Home espresso log: Gaggia Classic Evo Pro · DF64 · GaggiMate · BOOKOO scale.
+Home espresso bar site and shot log: Gaggia Classic Evo Pro · GaggiMate Pro · DF64 II · BOOKOO.
+Live at https://foreunder.github.io/Coffee/ (GitHub Pages, publishes on every push to `main`). Claude maintains this repo.
 
-- `index.html` – the shot log page (open it in a browser; works offline)
-- `data/shots.csv` – every pull, spreadsheet-ready
-- `data/shots.json` – same data, structured
-- `scripts/build.py` – rebuilds the data files from the live log export
+## Master copies
+| Data | Master | Generated from it |
+|---|---|---|
+| Shot log | `data/shots.json` | `data/shots.csv`, `data/shots.js` (`window.SHOTS`) |
+| Beans, drinks, menu settings | `menu/data.js` | `data/beans.json`, `window.BEANS` in `data/shots.js` |
+| Photo album | `album/album.json` + `album/photos/` | — |
 
-The live log is the master copy; this repo is updated by Claude after each logged session.
+Never hand-edit a generated file. Bean purchases and spend live in Jamey's private Google Sheets, not here.
 
-## Maintaining
-- `source.html` is the live claude.ai page; `python3 scripts/page.py` builds `index.html` from it.
-- `python3 scripts/build.py <export_dir>` rebuilds `data/` from the shot export.
-- A shot with `"ref": true` is the bean's dial-in reference shown at the top of the page.
+## Updating
+- **Shots:** write `/home/claude/pending_shots.json` (`add`, `update`, `beans`, `message`) and run `python3 scripts/sync_shots.py`. It pulls, merges by `n`, rewrites the json/csv/js, sets `left`/`status` on beans in `menu/data.js`, regenerates the bean files, commits and pushes.
+- **Beans:** edit `menu/data.js`, then `python3 scripts/beans.py`. A bean's key (the `bean` name in the shot log) is `logName` if set, otherwise `<roaster short> <name>`, e.g. "Hill of Beans Java Estate".
+- **Album:** `python3 scripts/album.py PHOTOS... [--place] [--date] [--caption]` for local files; `scripts/album_stage.py` + `scripts/album_merge.py --set "<name>"` for Drive downloads. Published copies are resized and stripped of all metadata (no GPS).
+
+## Pages
+| Path | What it is |
+|---|---|
+| `/` (`index.html`) | Shot log: every pull, reference shots, stats |
+| `menu/` | Guest menu. `?order` = ordering version; `#board` = TV board; `?order#bar` = order screen; `?order#table` = table iPad queue |
+| `tv/`, `ordertv/`, `quiz/` | Short redirects for the Fire TVs: board, ordering board, Pub Quiz |
+| `menu/recipes.html` | Bar recipes, barista-standard milk per drink, current dial-ins, Dial-In Coach |
+| `menu/scorecard.html` | Coffees rated golf-style (eagle to double bogey); family ratings via the guest backend |
+| `menu/share.html` | Guest photo upload to Jamey's Drive |
+| `menu/about.html` | "Why a Thistle?" story |
+| `menu/links.html` | Every link in one page (Jamey's admin page) |
+| `menu/table.html`, `card.html`, `coaster.html` | Static iPad table card; printable 4×6 QR card; 3×3 coaster inserts (`?order` for ordering QR) |
+| `menu/trivia/` | Pub Quiz: `index.html` on the TV, `play.html` on phones (`?qm=1` once = quizmaster), `range.html` solo practice |
+| `album/` | Photo slideshow for TV or iPad (`?order=date\|shuffle`, `?s=` seconds) |
+
+## Services
+- **Orders:** ntfy.sh topic `ntfyTopic` in `menu/data.js` (no account). Ordering is off unless `ordering: true` or the URL has `?order`.
+- **Pub Quiz:** public MQTT brokers over WSS (HiveMQ, EMQX fallback), topics `<ntfyTopic>-quiz-<room>-tv|-in` and `-quiz-live`. Questions: `questions.js`, Open Trivia DB (`otdb.js`, CC BY-SA 4.0) and the family Google Sheet (`family.js`, must stay anyone-with-link viewer).
+- **Guest backend:** Google Apps Script web app bound to the "Foreunder Guest Data" sheet; source in `tools/foreunder-guest.gs`, URL in `guestApi` in `menu/data.js`. Takes ratings, pour photos (to Drive "Foreunder Pours") and quiz rounds; GET returns ratings, course records and round history. Editing the `.gs` here does nothing until it's pasted into the Apps Script project and redeployed.
 
 ## GaggiMate userscripts (`tools/`)
-Install in Safari with the Userscripts extension; both run on `gaggimate.local`.
-- `gaggimate-fahrenheit.user.js` – shows temperatures in °F.
-- `gaggimate-autonotes.user.js` – when a shot saves, fills blank Beans, Grind and Dose In with the values from the last shot of the same profile (re-reading that shot, so corrections carry forward). Needs the GaggiMate page open on a device during the shot. Learns a profile after one shot with notes typed in.
-
-## Foreunder Coffee House menu
-- `menu/` – guest menu: https://foreunder.github.io/Coffee/menu/ (add `?order` for the ordering version)
-  - `#board` – TV menu board (drinks, dessert, coffees, QR). `tv/` and `ordertv/` are short redirects for the Fire TVs
-  - `?order#bar` – order screen; `?order#table` – table iPad with live queue
-  - `about.html` – Why a Thistle? brand story
-  - `recipes.html` – bar recipes, current dial-ins, the Dial-In Coach (next grind move from each coffee's own shot history) and beans left per bag (bag weight minus logged doses; set `weighed: {g, afterShot}` on a bean in `data.js` to correct it). Reads `data.js` and the Shot Log mirror.
-  - `trivia/` – the Pub Quiz. `index.html` runs on the TV (short address `/Coffee/quiz`) and hosts the game; phones join through `play.html` (the menu's Pub quiz button finds the running game by itself; QR and room code also work; `?qm=1` once makes a phone the quizmaster; that phone gets a play/host toggle at the top, remembered per phone). TV and phones talk through ntfy.sh, the same relay as orders: topics `<ntfyTopic>-quiz-<room>-tv` (state), `-in` (joins/answers) and `-quiz-live` (which room is on). No direct device connections, so any Wi-Fi or cell network works. Bar-style scoring: 30 s per question (`?secs=` on the TV to change), a correct answer is worth 1,000 at the start falling to 100 at the buzzer (last question doubles), and two wrong answers drop out at the 1/3 and 2/3 marks; anyone sitting on a dropped answer has to re-pick. The clock always runs the full time (quizmaster can reveal early); switching answers re-stamps the time. Game modes (host picks in the lobby): Pub Night (every category), Foreunder (Coffee, Golf, Scotland) or Pick categories. `otdb.js` downloads the Open Trivia DB multiple-choice bank (CC BY-SA 4.0) into the TV browser in the background, about one request every 5.5 s, refreshed weekly (`?otdb=0` turns it off); host picks easy/mixed/hard. `family.js` pulls Family & Regulars questions from the Google Sheet "Foreunder Pub Quiz – Family & Regulars Questions" (tab "Questions"; must be shared as anyone-with-link viewer) every time the TV loads, caching the last good copy. Questions live in `questions.js` (first answer is the correct one; shuffled each game). Test locally with any ntfy-compatible relay and `?relay=http://127.0.0.1:9100`.
-  - `links.html` – every Foreunder link in one page
-  - `table.html` – static table card for older iPads
-  - `card.html` – printable 4×6 QR table card; `coaster.html` – 3×3 QR insert for the 4×4 acrylic coaster
-- `menu/data.js` – beans, drinks and recipes; Claude keeps it current
-- Orders relay through ntfy.sh (no account). Topic is in `data.js`.
+Safari + Userscripts extension on the iPad; both run on `gaggimate.local`.
+- `gaggimate-fahrenheit.user.js` – shows temperatures in °F (display only).
+- `gaggimate-autonotes.user.js` – when a shot saves, fills blank Beans, Grind and Dose In from the last shot on the same profile. The GaggiMate page must be open during the shot.

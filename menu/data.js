@@ -1,5 +1,7 @@
-// Foreunder Coffee House menu data.
+// ForeUnder Coffee House menu data.
 // Claude keeps this file current. Status values: "bar" (espresso, on hand), "press" (French press only), "out" (finished).
+// Beans: the shot log names a bean "<roaster short> <name>" (e.g. "Hill of Beans Java Estate"); logName overrides that.
+// bagOz is the current bag size. data/beans.json is generated from this file by scripts/beans.py.
 window.FOREUNDER = {
   siteUrl: "https://foreunder.github.io/Coffee/menu/",
   // Orders are relayed through ntfy.sh on this topic. Anyone who knows the topic name can read it,
@@ -18,7 +20,7 @@ window.FOREUNDER = {
 
   beans: [
     {
-      id: "rockbrook", left: 0, bagArt: "photos/bag-rockbrook.jpg", score: 3, scoreNote: "The house espresso. Balanced and the one I reach for most.",
+      id: "rockbrook", bagOz: 16, left: 0, bagArt: "photos/bag-rockbrook.jpg", score: 3, scoreNote: "The house espresso. Balanced and the one I reach for most.",
       status: "out",
       name: "Rockbrook Espresso", short: "Rockbrook", cue: "Rich, smooth, balanced",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -37,7 +39,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C", dialNote: "Grind 13 on the GaggiMate (26–29 s mid-October at 93 °C, creamy and nutty). Expect a little longer at 92/90."
     },
     {
-      id: "malabar", left: 12, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
+      id: "malabar", bagOz: 8, left: 12, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
       status: "bar",
       name: "India Monsooned Malabar", short: "Malabar", cue: "Heavy, nutty, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -57,7 +59,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 6.5 · 92/90 °C · about 31 s", dialNote: "New 8 oz bag (11/25): start at 6.5 and correct from the first shot. A fresh bag ran grind 7 in October. Last bag: grind 6.5 since 11/1 (25.5, 37.2 and 31 s). Grind 6 ran long once the 3 s ramp went in. Earlier: grind 6 (28.5 s on 10/24, one of the best yet). Was grind 7 when fresher (10/12). Keep the portafilter locked in the group while the machine heats; a cold portafilter added 7 s to the first shot on 10/12."
     },
     {
-      id: "brazil", left: 0, bagArt: "photos/bag-brazil.jpg",
+      id: "brazil", bagOz: 16, logName: "Hill of Beans Brazil Natural Legender Especial (Cerrado)", left: 0, bagArt: "photos/bag-brazil.jpg",
       status: "out",
       name: "Brazil · Natural Legender Especial", short: "Brazil", cue: "Sweet, silky, nutty",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -76,7 +78,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C · about 29–31 s", dialNote: "Back to grind 13 on 11/7 as the bag ages (31.2 s; 13.5 ran 29 s). Grind 13.5 from 10/31. Earlier: dialed 10/18 at grind 13: 31 s, creamy and nutty. 14 ran 27 s, a little sweeter and drier. 12 ran 46.8 s and 11 choked at 54 s, so the window is narrow."
     },
     {
-      id: "ethiopia-kochere", left: 0, bagArt: "photos/bag-ethiopia.jpg",
+      id: "ethiopia-kochere", bagOz: 16, left: 0, bagArt: "photos/bag-ethiopia.jpg",
       status: "out",
       name: "Ethiopian Yirgacheffe 'Kochere'", short: "Ethiopia", cue: "Bright, floral, complex",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -114,7 +116,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C · target 28–32 s", dialNote: "Grind 13 on 11/27: 32.9 s to 35.9 g, clean. The bag is drifting finer as it ages. Grind 14 on 11/21 ran 27.7 s and 22.5 s (a touch fast), so 13.5 is the setting. Grind 12 ran 41.7 s. Before that: grind 9.5 ran 49–63 s across four shots (11/15–11/21), and 8.5 ran 58.5 s on 11/15. Grind 8.5 on the standard profile, 11/7: 39.0 s to 36.2 g, great crema and full body. Mocha shots that night ran 38.2 s and 45.2 s. Lever profile at the same grind ran 54 s and tasted over-extracted by comparison. If it tastes ashy or bitter, drop the brew phase to 88 °C. Side-by-side test planned: Sumatra PI vs Sumatra Lever."
     },
     {
-      id: "honduras", left: 0, bagArt: "photos/bag-honduras.jpg",
+      id: "honduras", logName: "Hill of Beans Honduras", left: 0, bagArt: "photos/bag-honduras.jpg",
       status: "out",
       name: "Honduras \"Manos de Mujer\"", short: "Honduras", cue: "Chocolate, earthy, smooth",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -188,7 +190,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · start grind 11 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 11: closest match is the Honduras (also washed, medium, high grown), which dialed at 11. Correct from the first shot at about 5 s per grind step. If it tastes thin at 36 g, try 40 g like the Honduras before touching the grind."
     },
     {
-      id: "colombia", bagArt: "photos/bag-colombia.jpg", score: 4, scoreNote: "Friendly and sweet; better in the press than as espresso.",
+      id: "colombia", bagOz: 12, bagArt: "photos/bag-colombia.jpg", score: 4, scoreNote: "Friendly and sweet; better in the press than as espresso.",
       status: "out",
       name: "Colombia", short: "Colombia", cue: "Round, sweet, cocoa",
       roaster: "Stories Coffee Co.",
@@ -207,7 +209,7 @@ window.FOREUNDER = {
       recipe: "Espresso: 18 g in · 36 g out · grind 10. Press: 30 g · Timemore C3S 25 clicks · 450 g water · 4 min steep"
     },
     {
-      id: "stories-espresso", score: 4, scoreNote: "A good chocolatey starter blend.",
+      id: "stories-espresso", bagOz: 12, score: 4, scoreNote: "A good chocolatey starter blend.",
       status: "out",
       name: "Espresso Blend",
       roaster: "Stories Coffee Co.",

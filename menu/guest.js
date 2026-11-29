@@ -1,4 +1,4 @@
-// Talks to the Foreunder guest backend (a Google Apps Script web app in Jamey's Google account).
+// Talks to the ForeUnder guest backend (a Google Apps Script web app in Jamey's Google account).
 // Set guestApi in data.js to the web app URL; while it is empty, guest features stay hidden.
 window.GUEST = (function(){
   var M = window.FOREUNDER || {};

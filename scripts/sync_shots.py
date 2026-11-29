@@ -8,6 +8,8 @@ so one "always allow" approval covers every future sync.
 pending_shots.json: {"add": [shot, ...], "update": {"<n>": {field: value}}, "beans": {"<id>": {"left": 0, "status": "out"}}, "message": "..."}
 """
 import csv, json, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import beans
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PENDING = '/home/claude/pending_shots.json'
@@ -68,6 +70,7 @@ def main():
             block = re.sub(r'status: "[a-z]+"', f'status: "{f["status"]}"', block, count=1)
         d = d[:i] + block + d[j:]
     open(dp, 'w').write(d)
+    beans.build()  # data/beans.json and window.BEANS follow menu/data.js
 
     git('add', 'data', 'menu/data.js', 'scripts')
     if not git('diff', '--cached', '--quiet', check=False).returncode:
@@ -76,7 +79,7 @@ def main():
         msg = p.get('message', 'Update shot log') + (
             '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
             '\nClaude-Session: https://claude.ai/code/session_01GG1aF5qBzxrNKRopA54wvz')
-        git('-c', 'user.name=Foreunder', '-c', 'user.email=noreply@anthropic.com', 'commit', '-q', '-m', msg)
+        git('-c', 'user.name=ForeUnder', '-c', 'user.email=noreply@anthropic.com', 'commit', '-q', '-m', msg)
         git('push', '-q', 'origin', 'HEAD:main')
         print('pushed', git('rev-parse', '--short', 'HEAD').stdout.strip())
     os.remove(PENDING)

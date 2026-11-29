@@ -1,4 +1,4 @@
-// Shared bits for the Foreunder Pub Quiz (TV host and phone player).
+// Shared bits for the ForeUnder Pub Quiz (TV host and phone player).
 // The TV is the host and keeps the whole game. TV and phones talk through a public MQTT broker
 // over secure WebSockets: works on any Wi-Fi or cell network, no accounts, and no per-household
 // message cap (the old ntfy.sh relay capped a whole home connection and froze games).

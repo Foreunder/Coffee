@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f1c16">
-<title>Pub Quiz · Foreunder Coffee House</title>
+<title>Pub Quiz · ForeUnder Coffee House</title>
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans+SC:wght@500;700&display=swap">
@@ -342,7 +342,7 @@ input.code{text-transform:uppercase;letter-spacing:.3em;font:400 30px/1 "IM Fell
       else body.push(el("p",{class:"muted",style:"margin:8px 0 0;font-size:14px",text: V.cats.join(" · ")}));
       // Course: par 3 = easy, par 4 = normal, par 5 = hard, hole by hole like the real card.
       var sel = el("select",{class:"sel",onchange:function(e){ send({ t:"qm", cmd:"course", course:e.target.value }); V.course = e.target.value; }},
-        [["house","Foreunder"],["masters","The Masters"],["open","The Open Championship"],["usopen","U.S. Open"]].map(function(g){
+        [["house","ForeUnder"],["masters","The Masters"],["open","The Open Championship"],["usopen","U.S. Open"]].map(function(g){
           var cs = V.courses.filter(function(c){ return c[2] === g[0]; });
           return cs.length ? el("optgroup",{label:g[1]}, cs.map(function(c){ var best = V.recs.filter(function(r){ return r[0] === c[0]; }).sort(function(a, b){ return a[2] - b[2]; })[0];
             return el("option",{value:c[0],selected: c[0] === V.course ? "" : null}, c[1] + " (par " + c[3] + ")" + (best ? " \u00b7 record " + fmtPar(best[2]) + " " + best[3] : "")); })) : null;
