@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Nov 29, 9:00 AM",
+  leftAsOf: "Nov 29, 10:40 AM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -152,7 +152,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 11.5 · 92/90 °C · about 30–32 s", dialNote: "Grind 11.5, 11/16: 31.7 s to 36.4 g. Grind 12, 11/15: 30.0 s to 35.7 g on the first pull, in range. Why 12 to start: Rockbrook, the closest blend, dialed at 13, and this bag is fresher, so it should run a little faster. About 5–6 s per grind step."
     },
     {
-      id: "java-estate", bagOz: 8, left: 9,
+      id: "java-estate", bagOz: 8, left: 8,
       status: "bar",
       name: "Java Estate", short: "Java", cue: "Dark chocolate, warm spice, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -168,7 +168,7 @@ window.FOREUNDER = {
       elevation: "3,300+ ft", cert: "Certified Organic",
       expect: "Wet-hulled Indonesian coffee from the Serba Usaha Cooperative, roasted medium-dark. Dark chocolate, warm spice and a subtle earthy sweetness, with mild acidity and a velvety finish.",
       scale: { body: 4, acidity: 2, roast: 4 },
-      recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Dialed at 10.5, 11/29: 30.9 s and 27.4 s, both to ~36 g with flat 9 bar. 12.5 ran 20.2 s under 9 bar and tasted bad (11/28). About 5 s per grind step."
+      recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Dialed at 10.5, 11/29: 30.9 s, 27.4 s and 29.2 s, all to ~36 g with flat 9 bar. 12.5 ran 20.2 s under 9 bar and tasted bad (11/28). About 5 s per grind step."
     },
     {
       id: "guatemalan-medium", bagOz: 8, left: 6,
