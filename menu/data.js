@@ -169,7 +169,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · start grind 12.5 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 12.5: closest match is the Sumatra (also wet hulled, ~13.5 late in its bag), roasted a step lighter so it should want a little finer. Correct from the first shot at about 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", left: 8,
+      id: "guatemalan-medium", left: 6,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
