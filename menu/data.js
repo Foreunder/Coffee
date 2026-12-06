@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Dec 6, 9:00 AM",
+  leftAsOf: "Dec 6, 10:43 AM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -152,7 +152,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 11.5 · 92/90 °C · about 30–32 s", dialNote: "Grind 11.5, 11/16: 31.7 s to 36.4 g. Grind 12, 11/15: 30.0 s to 35.7 g on the first pull, in range. Why 12 to start: Rockbrook, the closest blend, dialed at 13, and this bag is fresher, so it should run a little faster. About 5–6 s per grind step."
     },
     {
-      id: "java-estate", bagOz: 8, left: 3,
+      id: "java-estate", bagOz: 8, left: 1,
       status: "bar",
       name: "Java Estate", short: "Java", cue: "Dark chocolate, warm spice, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
