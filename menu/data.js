@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Dec 12, 10:24 AM",
+  leftAsOf: "Dec 13, 7:39 AM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -97,7 +97,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 40 g out · grind 9.5 · 92/90 °C · about 28–32 s", dialNote: "Grind 9 from 11/7 as the bag ages (grind 10 ran 25.8 s on the soft-PI profile; a full step adds about 9 s on this bean). 92 °C fixed it on 10/29: 94 °C tasted bitter, grassy and like black licorice; 92 came out thicker and creamy. Earlier: grind 10 at 94 °C ran 29.8 s to 39.4 g on 10/18: cleaner, fruity, tastes like dates. Grind 9 at 93 °C ran 38.5 s and came out lighter. Kealey's oat-milk latte coffee."
     },
     {
-      id: "sumatra", bagOz: 12, left: 3, bagArt: "photos/bag-sumatra.jpg",
+      id: "sumatra", bagOz: 12, left: 2, bagArt: "photos/bag-sumatra.jpg",
       status: "bar",
       name: "Sumatra Mandheling", short: "Sumatra", cue: "Deep, earthy, bold",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -135,7 +135,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 40 g out · grind 9.5 · 92/90 °C · about 28 s", dialNote: "Bag aging: grind 9.5 ran 27.7 s on 11/26 (10.25 ran 25.2 s, 11 had drifted to 23–27 s). Best at 40 g out: 29.2 s to 40.1 g at grind 11 on 11/8 had much better flavor, with some earthy tones. At 36 g out it ran 33.0 s. On the way there, 13 ran 21.7 s and 12 ran 28.0 s (about 5–6 s per step on this bean)."
     },
     {
-      id: "northwest-espresso", bagOz: 8, left: 6, bagArt: "photos/bag-northwest.jpg",
+      id: "northwest-espresso", bagOz: 8, left: 5, bagArt: "photos/bag-northwest.jpg",
       status: "bar",
       name: "Northwest Espresso", short: "Northwest", cue: "Smooth, bold, smoky",
       roaster: "A Hill of Beans Coffee Roasters",
