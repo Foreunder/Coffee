@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Dec 18, 8:20 PM",
+  leftAsOf: "Dec 19, 7:48 AM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -171,7 +171,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Dialed at 10.5, 11/29: 30.9 s, 27.4 s and 29.2 s, all to ~36 g with flat 9 bar. 12.5 ran 20.2 s under 9 bar and tasted bad (11/28). About 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", bagOz: 8, left: 5,
+      id: "guatemalan-medium", bagOz: 8, left: 4,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
