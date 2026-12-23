@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Dec 19, 11:34 PM",
+  leftAsOf: "Dec 22, 2:30 PM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -39,7 +39,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C", dialNote: "Grind 13 on the GaggiMate (26–29 s mid-October at 93 °C, creamy and nutty). Expect a little longer at 92/90."
     },
     {
-      id: "malabar", bagOz: 8, left: 12, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
+      id: "malabar", bagOz: 8, left: 24, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
       status: "bar",
       name: "India Monsooned Malabar", short: "Malabar", cue: "Heavy, nutty, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -152,8 +152,8 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 11.5 · 92/90 °C · about 30–32 s", dialNote: "Grind 11.5, 11/16: 31.7 s to 36.4 g. Grind 12, 11/15: 30.0 s to 35.7 g on the first pull, in range. Why 12 to start: Rockbrook, the closest blend, dialed at 13, and this bag is fresher, so it should run a little faster. About 5–6 s per grind step."
     },
     {
-      id: "java-estate", bagOz: 8, left: 0,
-      status: "out",
+      id: "java-estate", bagOz: 8, left: 12,
+      status: "bar",
       name: "Java Estate", short: "Java", cue: "Dark chocolate, warm spice, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
       roasterCity: "Omaha, NE",
@@ -161,9 +161,9 @@ window.FOREUNDER = {
       origin: "Indonesia · Taman Dadar (Serba Usaha Cooperative)",
       process: "Wet hulled",
       roastLevel: "Medium-dark",
-      roastDate: "2026-11-25",
-      roastNote: "Picked up 11/25; pickup date used until the bag date is confirmed",
-      opened: "2026-11-28",
+      roastDate: "2026-12-22",
+      roastNote: "New 8 oz bag picked up 12/22; pickup date used until the bag date is confirmed",
+      opened: null,
       bestFor: ["Espresso", "Mochas", "Milk drinks"],
       elevation: "3,300+ ft", cert: "Certified Organic",
       expect: "Wet-hulled Indonesian coffee from the Serba Usaha Cooperative, roasted medium-dark. Dark chocolate, warm spice and a subtle earthy sweetness, with mild acidity and a velvety finish.",
@@ -171,7 +171,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Dialed at 10.5, 11/29: 30.9 s, 27.4 s and 29.2 s, all to ~36 g with flat 9 bar. 12.5 ran 20.2 s under 9 bar and tasted bad (11/28). About 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", bagOz: 8, left: 2,
+      id: "guatemalan-medium", bagOz: 8, left: 14,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
