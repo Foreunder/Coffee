@@ -187,7 +187,7 @@ window.FOREUNDER = {
       elevation: "4,200–5,500 ft", cert: "Fair Trade Certified Organic",
       expect: "Strictly hard bean from the family-run Finca Huixoc in Huehuetenango, fully washed and roasted medium. A rich, clean cup with subtle chocolate undertones.",
       scale: { body: 3, acidity: 2, roast: 3 },
-      recipe: "18 g in · 36 g out · start grind 11 · 92/90 °C · target 28–32 s", dialNote: "New bean. Starting at 11: closest match is the Honduras (also washed, medium, high grown), which dialed at 11. Correct from the first shot at about 5 s per grind step. If it tastes thin at 36 g, try 40 g like the Honduras before touching the grind."
+      recipe: "18 g in · 36 g out · start grind 11 · 92/90 °C · target 28–32 s", dialNote: "New 8 oz bag (12/22): start at 11 and correct from the first shot. Last bag finished at grind 10.5: 28.0 s (12/20), 32.5 s and 28.5 s (12/24) to ~36 g. Grind 11 ran 24–30 s on the first bag. About 5 s per grind step. If it tastes thin at 36 g, try 40 g like the Honduras before touching the grind."
     },
     {
       id: "colombia", bagOz: 12, bagArt: "photos/bag-colombia.jpg", score: 4, scoreNote: "Friendly and sweet; better in the press than as espresso.",
