@@ -15,7 +15,7 @@ window.FOREUNDER = {
   // Seasonal section heading. Swap the drinks marked section: "seasonal" when the season changes.
   season: { name: "Fall", sub: "Here for the season. Ask Jamey which one he's pouring." },
   // Shots (= drinks) left per bag. Claude updates these every time shots are pulled.
-  leftAsOf: "Dec 26, 8:43 PM",
+  leftAsOf: "Dec 27, 8:33 AM",
   decafNote: "No decaf right now. Ask Jamey and he'll sort you out.",
 
   beans: [
@@ -39,7 +39,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 13 · 92/90 °C", dialNote: "Grind 13 on the GaggiMate (26–29 s mid-October at 93 °C, creamy and nutty). Expect a little longer at 92/90."
     },
     {
-      id: "malabar", bagOz: 8, left: 13, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
+      id: "malabar", bagOz: 8, left: 12, score: 3, scoreNote: "Heavy, nutty and outstanding in a mocha.",
       status: "bar",
       name: "India Monsooned Malabar", short: "Malabar", cue: "Heavy, nutty, earthy",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -56,7 +56,7 @@ window.FOREUNDER = {
       expect: "Green coffee left open to the monsoon winds and humidity on India's Malabar coast, which swells the beans and strips out acidity. Mellow and earthy, with a heavy, syrupy body, nutty notes and a subtle sweetness.",
       take: "Thick and full of flavor, with real nuttiness. Outstanding in a mocha.",
       scale: { body: 5, acidity: 1, roast: 3 },
-      recipe: "18 g in · 36 g out · grind 7 · 92/90 °C · target 28–32 s", dialNote: "Grind 7 from 12/26: at 6.5 this bag ran 47–50 s on 4 of 6 shots (12/26), with only one warm shot in range (29.5 s). Earlier: New 8 oz bag (11/25): start at 6.5 and correct from the first shot. A fresh bag ran grind 7 in October. Last bag: grind 6.5 since 11/1 (25.5, 37.2 and 31 s). Grind 6 ran long once the 3 s ramp went in. Earlier: grind 6 (28.5 s on 10/24, one of the best yet). Was grind 7 when fresher (10/12). Keep the portafilter locked in the group while the machine heats; a cold portafilter added 7 s to the first shot on 10/12."
+      recipe: "18 g in · 36 g out · grind 6.75 · 92/90 °C · target 28–32 s", dialNote: "Grind 6.75 from 12/27: grind 7 ran 24.5 s on the first morning shot (12/27), too fast. Grind 7 from 12/26: at 6.5 this bag ran 47–50 s on 4 of 6 shots (12/26), with only one warm shot in range (29.5 s). Earlier: New 8 oz bag (11/25): start at 6.5 and correct from the first shot. A fresh bag ran grind 7 in October. Last bag: grind 6.5 since 11/1 (25.5, 37.2 and 31 s). Grind 6 ran long once the 3 s ramp went in. Earlier: grind 6 (28.5 s on 10/24, one of the best yet). Was grind 7 when fresher (10/12). Keep the portafilter locked in the group while the machine heats; a cold portafilter added 7 s to the first shot on 10/12."
     },
     {
       id: "brazil", bagOz: 16, logName: "Hill of Beans Brazil Natural Legender Especial (Cerrado)", left: 0, bagArt: "photos/bag-brazil.jpg",
