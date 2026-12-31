@@ -171,7 +171,7 @@ window.FOREUNDER = {
       recipe: "18 g in · 36 g out · grind 10.5 · 92/90 °C · target 28–32 s", dialNote: "Dialed at 10.5, 11/29: 30.9 s, 27.4 s and 29.2 s, all to ~36 g with flat 9 bar. 12.5 ran 20.2 s under 9 bar and tasted bad (11/28). About 5 s per grind step."
     },
     {
-      id: "guatemalan-medium", bagOz: 8, left: 8,
+      id: "guatemalan-medium", bagOz: 8, left: 7,
       status: "bar",
       name: "Guatemalan Medium", short: "Guatemalan", cue: "Rich, clean, chocolate",
       roaster: "A Hill of Beans Coffee Roasters",
@@ -187,7 +187,7 @@ window.FOREUNDER = {
       elevation: "4,200–5,500 ft", cert: "Fair Trade Certified Organic",
       expect: "Strictly hard bean from the family-run Finca Huixoc in Huehuetenango, fully washed and roasted medium. A rich, clean cup with subtle chocolate undertones.",
       scale: { body: 3, acidity: 2, roast: 3 },
-      recipe: "18 g in · 36 g out · start grind 11 · 92/90 °C · target 28–32 s", dialNote: "New 8 oz bag (12/22) at grind 11: 23.5 s (12/27) and 35 s (12/29), averaging in range; holding 11. Last bag finished at grind 10.5: 28.0 s (12/20), 32.5 s and 28.5 s (12/24) to ~36 g. Grind 11 ran 24–30 s on the first bag. About 5 s per grind step. If it tastes thin at 36 g, try 40 g like the Honduras before touching the grind."
+      recipe: "18 g in · 36 g out · start grind 11 · 92/90 °C · target 28–32 s", dialNote: "New 8 oz bag (12/22) at grind 11: 39.5 s and 23.5 s (12/27), 35 s (12/29); swings with machine heat, holding 11. Last bag finished at grind 10.5: 28.0 s (12/20), 32.5 s and 28.5 s (12/24) to ~36 g. Grind 11 ran 24–30 s on the first bag. About 5 s per grind step. If it tastes thin at 36 g, try 40 g like the Honduras before touching the grind."
     },
     {
       id: "colombia", bagOz: 12, bagArt: "photos/bag-colombia.jpg", score: 4, scoreNote: "Friendly and sweet; better in the press than as espresso.",
